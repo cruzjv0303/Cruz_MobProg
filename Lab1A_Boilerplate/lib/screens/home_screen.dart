@@ -16,6 +16,11 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   int _selectedIndex = 0;
+
+static const List<String> _titles = <String>[
+  'facebook',
+  'Notifications',  
+];
   
 
   static const List<Widget> _pages = <Widget>[
@@ -35,7 +40,7 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          'facebook',
+          _titles[_selectedIndex],
           style: TextStyle(
             color: AppColors.facebookBlue,
             fontSize: 28.sp,
