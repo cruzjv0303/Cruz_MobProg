@@ -7,7 +7,7 @@ import 'screens/newsfeed_screen.dart';
 // App entry.
 // TODO: In pubspec.yaml, replace 'surname' with your own surname
 // (name: surname_mobprog). The folder name is surname_mobprog.
-
+  
 void main() {
   runApp(const MyApp());
 }
