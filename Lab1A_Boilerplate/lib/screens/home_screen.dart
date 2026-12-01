@@ -19,14 +19,15 @@ class _HomeScreenState extends State<HomeScreen> {
 
 static const List<String> _titles = <String>[
   'facebook',
-  'Notifications',  
+  'Notifications', 
+  'Profile', 
 ];
   
 
   static const List<Widget> _pages = <Widget>[
     NewsFeedScreen(),
     NotificationScreen(),
-    Center(child: Text('Notifications')),
+    Center(child: Text('Profile')),
   ];
 
   void _onItemTapped(int index) {
@@ -50,11 +51,19 @@ static const List<String> _titles = <String>[
       ),
       body: IndexedStack(index: _selectedIndex, children: _pages),
       bottomNavigationBar: BottomNavigationBar(
+        type: BottomNavigationBarType.fixed,
         items: const <BottomNavigationBarItem>[
-          BottomNavigationBarItem(icon: Icon(Icons.home), label: 'Home'),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.home),
+            label: 'Home',
+          ),
           BottomNavigationBarItem(
             icon: Icon(Icons.notifications),
             label: 'Notifications',
+          ),
+          BottomNavigationBarItem( 
+            icon: Icon(Icons.person),
+            label: 'Profile', 
           ),
         ],
         currentIndex: _selectedIndex,
