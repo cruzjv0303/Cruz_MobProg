@@ -18,7 +18,7 @@ class _HomeScreenState extends State<HomeScreen> {
   int _selectedIndex = 0;
 
 static const List<String> _titles = <String>[
-  'facebook',
+  'Tambayan',
   'Notifications', 
   'Profile', 
 ];
