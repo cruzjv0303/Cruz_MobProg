@@ -22,7 +22,6 @@ class NotificationScreen extends StatefulWidget {
 }
 
 class _NotificationScreenState extends State<NotificationScreen> {
-  // PALITAN DITO: 20 notifications na naka-connect sa post mo (Liked your post only).
   static final List<NotificationItemData> _notifications =
       <NotificationItemData>[
     NotificationItemData(

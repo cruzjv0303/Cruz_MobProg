@@ -27,7 +27,7 @@ class MyApp extends StatelessWidget {
           scrollBehavior: const _CleanScrollBehavior(),
           title: 'Facebook',
           theme: ThemeData(
-            primaryColor: AppColors.facebookBlue,
+            primaryColor: AppColors.tambayanBP,
             scaffoldBackgroundColor: AppColors.background,
             appBarTheme: const AppBarTheme(
               backgroundColor: AppColors.white,

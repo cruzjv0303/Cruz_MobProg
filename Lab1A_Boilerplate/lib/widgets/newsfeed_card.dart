@@ -112,7 +112,7 @@ class NewsFeedCard extends StatelessWidget {
               children: [
                 const Icon(
                   Icons.thumb_up,
-                  color: AppColors.facebookBlue,
+                  color: AppColors.tambayanBP,
                   size: 18,
                 ),
                 SizedBox(width: 4.w),
@@ -137,8 +137,8 @@ class NewsFeedCard extends StatelessWidget {
                   icon: isLiked ? Icons.thumb_up : Icons.thumb_up_outlined,
                   label: 'Like',
                   onTap: onLike,
-                  iconColor: isLiked ? AppColors.facebookBlue : AppColors.grey,
-                  textColor: isLiked ? AppColors.facebookBlue : AppColors.grey,
+                  iconColor: isLiked ? AppColors.tambayanBP : AppColors.grey,
+                  textColor: isLiked ? AppColors.tambayanBP : AppColors.grey,
                   fontweight: isLiked ? FontWeight.w600 : FontWeight.normal,
                 ),
                 _ActionButton(

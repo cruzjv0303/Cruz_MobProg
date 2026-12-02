@@ -43,7 +43,7 @@ static const List<String> _titles = <String>[
         title: Text(
           _titles[_selectedIndex],
           style: TextStyle(
-            color: AppColors.facebookBlue,
+            color: AppColors.tambayanBP,
             fontSize: 28.sp,
             fontWeight: FontWeight.bold,
           ),
@@ -67,7 +67,7 @@ static const List<String> _titles = <String>[
           ),
         ],
         currentIndex: _selectedIndex,
-        selectedItemColor: AppColors.facebookBlue,
+        selectedItemColor: AppColors.tambayanBP,
         onTap: _onItemTapped,
       ),
     );
