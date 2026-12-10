@@ -30,14 +30,12 @@ class _NotificationScreenState extends State<NotificationScreen> {
       name: 'Adrian Salim',
       post: 'Hello to my million fans around the world!',
       description: 'Liked your post • 2m ago',
-      // Local asset image test
       imageSource: 'assets/images/jay_avatar.png',
     ),
     NotificationItemData(
       name: 'Robert Pineda',
       post: 'Hello to my million fans around the world!',
       description: 'Liked your post • 7m ago',
-      // Network image URL test
       imageSource: 'https://picsum.photos/id/1062/200/200',
     ),
     NotificationItemData(

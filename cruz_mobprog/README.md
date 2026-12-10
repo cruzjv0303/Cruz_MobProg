@@ -1,9 +1,2 @@
-# Lab Discussion LabAct1
-
-In order to add the image in newsfeed_card.dart, where the image will be added only in case there exists one in the post, then the string type property of the image path will be added as a parameter of the widget which is optional and nullable. The card layout structure has a condition that checks if the image path is not null and not empty in order to add the imageAsset widget.
-
-#  Lab Discussion LabAct2
-Both the 10 posts and 20 notifications are easy to scroll through due to the clean card layout and the dividers between the rows. The upgrade consisted of adding 20 notifications, a ‘Profile’ tab, the Tambayan name and the fresh kawayan & buko colour scheme. The main challenges were about keeping your place when changing tabs, not having a facebook-ish look and updating the colour names throughout the app. Taking some before and after shots was important too. All was good by saving the view per tab, going for the refreshing green/clean off-white colours and then updating the colour references throughout the app and finally taking the ‘before’ screen-shots from the previous version
-
 # Lab Discussion LabAct3
 I brought in some re-usable widgets such as PostCard, CustomInfo, CustomButton and colours and screen-sizing stuff into the profile, newsfeed and notification screens giving each one its data and buttons to press. I hit a couple of snags. There was a list type error, the apostrophe had broken the header-title and some funny photos without images. I sorted out the posts-list to make the likes work properly and the profile-title and the image-fallbacks and grid-alignment.
